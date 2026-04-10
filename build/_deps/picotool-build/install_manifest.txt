@@ -1,0 +1,7 @@
+/home/spikeypear/Desktop/cloned_repos/bare_keeb/build/_deps/picotool/picotool
+/home/spikeypear/Desktop/cloned_repos/bare_keeb/build/_deps/picotool/picotoolTargets.cmake
+/home/spikeypear/Desktop/cloned_repos/bare_keeb/build/_deps/picotool/picotoolTargets-release.cmake
+/home/spikeypear/Desktop/cloned_repos/bare_keeb/build/_deps/picotool/picotoolConfig.cmake
+/home/spikeypear/Desktop/cloned_repos/bare_keeb/build/_deps/picotool/picotoolConfigVersion.cmake
+/home/spikeypear/Desktop/cloned_repos/bare_keeb/build/_deps/picotool/enc_bootloader.elf
+/home/spikeypear/Desktop/cloned_repos/bare_keeb/build/_deps/picotool/enc_bootloader_mbedtls.elf
